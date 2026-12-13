@@ -4,6 +4,9 @@
 <head>
   <meta charset="utf-8">
   <title>Portfolio | yuzpopz™</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,6 +40,16 @@
     *::before,
     *::after {
       box-sizing: inherit
+    }
+
+    path {
+      fill: #111
+    }
+
+    @media (prefers-color-scheme: dark) {
+      path {
+        fill: #fff
+      }
     }
 
     body {
@@ -656,9 +669,9 @@
           every little detail until it feels just right. Thanks for taking the time to explore my projects!</p>
       </div>
       <a class="dn" href="#work" aria-label="Scroll to projects"><svg width="20" height="20" viewBox="0 0 24 24"
-            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 4v16M5 13l7 7 7-7" />
-          </svg></a>
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 4v16M5 13l7 7 7-7" />
+        </svg></a>
     </section>
     <div id="work"></div>
     <section class="soon rv">
